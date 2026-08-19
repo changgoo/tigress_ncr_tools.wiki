@@ -159,8 +159,7 @@ The fluctuating-field contribution recorded by the z-profiles is therefore
 
 $$
 \Pi_{\delta B}^{\rm raw}
-=
-\frac{
+=\frac{
 \mathcal{M}_h[
  dPB_{1,\rm 2p}+dPB_{2,\rm 2p}-dPB_{3,\rm 2p}
 ]}
@@ -171,8 +170,7 @@ First form the total magnetic Maxwell stress,
 
 $$
 \Pi_{B,\rm all}^{\rm raw}
-=
-\frac{
+=\frac{
 \mathcal{M}_h[
  PB_{1,\rm 2p}+PB_{2,\rm 2p}-PB_{3,\rm 2p}
 ]}
