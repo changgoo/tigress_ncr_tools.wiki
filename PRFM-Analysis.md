@@ -158,8 +158,8 @@ $$
 The fluctuating-field contribution recorded by the z-profiles is therefore
 
 $$
-\Pi_{\delta B}^{\rm raw}
-=\frac{
+\Pi_{\delta B}^{\rm raw} =
+\frac{
 \mathcal{M}_h[
  dPB_{1,\rm 2p}+dPB_{2,\rm 2p}-dPB_{3,\rm 2p}
 ]}
@@ -169,8 +169,8 @@ $$
 First form the total magnetic Maxwell stress,
 
 $$
-\Pi_{B,\rm all}^{\rm raw}
-=\frac{
+\Pi_{B,\rm all}^{\rm raw} =
+\frac{
 \mathcal{M}_h[
  PB_{1,\rm 2p}+PB_{2,\rm 2p}-PB_{3,\rm 2p}
 ]}
@@ -209,8 +209,8 @@ horizontally summed force-density profile and let $\Delta z$ be the uniform
 grid spacing. The implemented inward integral is
 
 $$
-W_{a,j}^{\rm raw}
-=\begin{cases}
+W_{a,j}^{\rm raw} =
+\begin{cases}
 -\Delta z\displaystyle\sum_{\substack{k\le j\\z_k<0}}dW_{a,k},
 & z_j<0,\\[8pt]
  \Delta z\displaystyle\sum_{\substack{k\ge j\\z_k\ge0}}dW_{a,k},
@@ -309,7 +309,7 @@ interpolated from the primary history:
 
 $$
 \Sigma_{\rm SFR,\tau}(t_j)
-=\operatorname{interp}
+=\mathrm{interp}
 \left[t_j;\{t_{\rm hst},\Sigma_{\rm SFR,\tau}\}\right],
 \qquad \tau\in\{10,40\}.
 $$
