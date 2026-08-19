@@ -210,8 +210,7 @@ grid spacing. The implemented inward integral is
 
 $$
 W_{a,j}^{\rm raw}
-=
-\begin{cases}
+=\begin{cases}
 -\Delta z\displaystyle\sum_{\substack{k\le j\\z_k<0}}dW_{a,k},
 & z_j<0,\\[8pt]
  \Delta z\displaystyle\sum_{\substack{k\ge j\\z_k\ge0}}dW_{a,k},
